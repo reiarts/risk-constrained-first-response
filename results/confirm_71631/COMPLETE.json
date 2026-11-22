@@ -1,0 +1,82 @@
+{
+ "dataset": "71631",
+ "manifest_sha256": "9ee7ee94f79cb6374cc5e7571beeea944b95de50ef269a49c9f4a9938ae5018c",
+ "purpose": "71631-transfer-correction-once",
+ "receipt_sha256": "2a9864767ca7db818a093dbd7358619be25dad6a1a21387746e025f9517475fc",
+ "run_id": "391e77233de8f3c3",
+ "sealed_sha256": "412a8b2ccf9a5a25811fbe30aed31ac240f4040c685df042c9dce3ae947eb303",
+ "단계 이미지": {
+  "llm": "sha256:ee2917e260bb5037ca93944bfcb845a8f867674c63de2284d28c541f1eaf3f08",
+  "snap": "sha256:ec74765bbe108c3505ea39adfa1c5dab2c708bceb97264ddfa698ecbb5a5a897",
+  "st": "sha256:403cdc9492323a0482062e03ec62264c31ee3f1a1bc59baef03d808d7a36a941",
+  "vl": "sha256:e3bb052552c2410b376cd26a03e622d6ad0cd48c00cb926ea9d277543fa66cc4"
+ },
+ "묶음": {
+  "code": "5fdaf96293c67ea0ba32c38e5b06c795bf455e22f32ba6af6f2f902544424e01",
+  "confirm": "4b1cc19e1a1033dca7643bd33387ea654bb47f23f51c39b516cc86db198a1a4f",
+  "hf-asr": "f5b3d6908d881e60cf213c2b7a7ee9e9191036b9559f95dca3418f9ab78ab47b",
+  "hf-diar": "8b11a48ce5d8aa3303ef3f614fe651b4e98cc106ad9f154daf0aa5f7c8a968a0",
+  "hf-llm": "baa6dbbe41ed846ed6fb928c17a83104710242b559271c075dd41f684faba121",
+  "roles": "a0b8fd0ac100e1c6ce481980ffd761632eaeca5fcf8006c78a4973abdfce7169",
+  "smart-turn": "8a27ec2ad47df4a7417dcc9f6a0890c5167ca4ae43ed6701d6c1fde637404626"
+ },
+ "묶음 index sha256": "fd679eef7b6ff49075996fdca2704a537b106f0037da8eb7c43165c3defe1637",
+ "산출": {
+  "counts31_index.json": {
+   "sha256": "19af5a84d31934f3077649a9106f21bd6119ad59fab18eff3911bf7a5d4efd1d",
+   "size": 6971
+  },
+  "counts31_v0_r1.json": {
+   "sha256": "c4ebc81a1a17ff44dac2af4b5b187b1de1ed4222814817b5df0019f67e1f22af",
+   "size": 27119
+  },
+  "counts31_v0_r2.json": {
+   "sha256": "75eea6d6b50f9ea05b34dfec3cd96c02f9a277649b3b1097fbedf0f361ccf2c5",
+   "size": 26880
+  },
+  "counts31_v1_r1.json": {
+   "sha256": "d488c9ed8fe98131460f6cffa230a5d7bfeb36dae47bd925245d48cdffd61cd5",
+   "size": 19926
+  },
+  "counts31_v1_r2.json": {
+   "sha256": "a1209945ecb45f7e38570ec3ee38ce8d5e7280c8f8312ffaca4d23fa7c7a4536",
+   "size": 19772
+  },
+  "counts31_v2_r1.json": {
+   "sha256": "694aa92e65bea7b052cca8b7850a568537ca850d05b679bf5378363b2d1e07c2",
+   "size": 27101
+  },
+  "counts31_v2_r2.json": {
+   "sha256": "30b61d179d5711ff9baa92a9935057fa2d5f75d4284c6972faa627dfadce51df",
+   "size": 26847
+  },
+  "report31.json": {
+   "sha256": "e4e9a5cd8edf8faef70d91582df92957f3c67fde2a234efde5dd0b1346a37c4d",
+   "size": 17129
+  },
+  "result.json": {
+   "sha256": "34cd743601c06e8e44605535d16ce02db91cd51a2fd413c3c774689ccc2d0b8b",
+   "size": 18831
+  },
+  "stages.json": {
+   "sha256": "a0bb538961896260c1ad2cef5df496b9b6cdaeb860c0a87052a380a20633fcd8",
+   "size": 589686
+  },
+  "stats31.json": {
+   "sha256": "ffe0fea5c34781d7bdb14e3db1cc9fd5c65c16bdcc3ab78474fbb82d51e2ae8d",
+   "size": 75196
+  }
+ },
+ "시각": "2026-11-13T08:12:20+0000",
+ "실행기 sha256": "ceb71775be055e00b99d1d76fe46ce9362fc5a2381e50e523fbbf5b439259f56",
+ "실행기 이미지": "sha256:3184677ee30c755d7d839c8bbc9a98377a564d26f60e0e2383def6221a8a13c1",
+ "정정": {
+  "descriptor sha256": "851617119df89d61086d3c7336ebaf27b8970d80db98f3496c90cf3cd4e412d9",
+  "가져온 단계": [
+   "prep",
+   "diar"
+  ],
+  "부모 run_id": "3891fffca391a18c"
+ },
+ "조각 canon sha256": "4d8eac2e399e7855245101f9359799a3b4d7c26224bc9b25641b97a41da9b4ab"
+}

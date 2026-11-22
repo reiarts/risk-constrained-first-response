@@ -1,0 +1,73 @@
+{
+ "script": "e0e2e8e3d3e02b0d75e7cb0993e5ad4d17d1b1c10c839ab18d2436a27e73e904",
+ "모형 sha256": {
+  "F": "fce936cbbae77a41f0ab9215553c227dabddb3241722007ed1fd03c28b604069",
+  "G": "10ac155a13188973345b78d0d3bdf592b563669519edbee99bd1d3b9ce5ab407"
+ },
+ "θ": {
+  "F": 0.27994,
+  "G": 0.33612
+ },
+ "규칙": [
+  1,
+  0.7
+ ],
+ "POL": "cont35",
+ "fdtx": "d2517fcc8b03d897204cfb9612bcc1877d54833693098a654320a29fe2edf652",
+ "w71631_eval": "0cc9c3cfb7d0d656c239e72bdd5d98800bbce6c26d17fb8c3c16648fb4b3af91",
+ "fincal": "d707b7e97555166937128956ede353f32e14ea2131d488fa5f607d43ee1b156a",
+ "inv_fincal": "e68ae540226c9e44ef64e83c42fc2d7071a8a7738464377e64bfa85d40a66b42",
+ "패키지": {
+  "numpy": "2.1.1",
+  "sklearn": "1.9.1",
+  "fuzzydtree": "d9efcd63f2c6806820400a8af557a8a6c4c1e9cd6387e3378a802300b7ad2105"
+ },
+ "산출 sha256": {
+  "F.json": "f78bc69022ec040c07fad13cc4038c2bcd208eb3938a3b24cf17ef70de2e8a97",
+  "G.json": "63c229922c440ca337815a52a511b511a2cd0bc0c393bb8f9dfdf8a4a5ea6f12",
+  "oracle_cal.jsonl": "423fe3d3a3e06597e17983e16de76f90c850c0c7e53ae5d835099146cec1294f",
+  "oracle_counts.json": "dafa3b10cf3bf22b43ef393ee4bf8f1f4beb1d966be0e709f5578064282400a6",
+  "oracle_w31.jsonl": "4cd7de5efa5487aa3e525e560042e6ea259d206bf23ccbd08e58b46f0a53bbe5",
+  "ticks_cal.jsonl": "b86ed696f74f0e9a87df98b6024ade7a8bcf3a8fe04e88287780345e9ddf1b20",
+  "ticks_w31.jsonl": "7c9693952e7fdf6e60fa1d55c08a25a36bc1c0a05955f69791421fcbba49f428"
+ },
+ "자료": {
+  "cal": {
+   "조각": 535,
+   "성분": 39,
+   "무음": 12536,
+   "tick": 56093
+  },
+  "w31": {
+   "조각": 107,
+   "성분": 29,
+   "무음": 40477,
+   "tick": 246523
+  }
+ },
+ "Python 참조판(JSON 만) 대 원 구현": {
+  "cal/F": {
+   "tick": 56093,
+   "비트 같음": 44868,
+   "최대 |차|": 1.1102230246251565e-16
+  },
+  "cal/G": {
+   "tick": 56093,
+   "비트 같음": 56093,
+   "최대 |차|": 0.0
+  },
+  "w31/F": {
+   "tick": 246523,
+   "비트 같음": 176176,
+   "최대 |차|": 1.6653345369377348e-16
+  },
+  "w31/G": {
+   "tick": 246523,
+   "비트 같음": 246523,
+   "최대 |차|": 0.0
+  }
+ },
+ "F 잎": 8,
+ "G 나무": 100,
+ "G 잎": 780
+}

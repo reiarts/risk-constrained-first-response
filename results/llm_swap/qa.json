@@ -1,0 +1,52 @@
+{
+ "모델": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "글 수": 200,
+ "토큰 수 최소 · 최대": [
+  114,
+  226
+ ],
+ "yes/no 토큰 표현": {
+  "yes": [
+   9891
+  ],
+  "Yes": [
+   9642
+  ],
+  " yes": [
+   10035
+  ],
+  " Yes": [
+   7566
+  ],
+  "no": [
+   2201
+  ],
+  "No": [
+   2822
+  ],
+  " no": [
+   912
+  ],
+  " No": [
+   2360
+  ]
+ },
+ "상위 20 포함": {
+  "yes·no 둘 다": 200,
+  "yes 만": 0,
+  "no 만": 0,
+  "둘 다 없음": 0
+ },
+ "한쪽 이상 상위 20 밖 비율": 0.0,
+ "SPEC 1% 규칙": "vLLM logprobs=20 유지",
+ "질량 최소 · 중앙": [
+  0.9604652927270626,
+  0.9932253310048815
+ ],
+ "1위 토큰 분포": {
+  "'no'": 123,
+  "'yes'": 77
+ },
+ "예시 template(글 '안녕')": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 16 Nov 2026\n\nYou are having a conversation with a user. you will get a speech segment of the user's turn. If you think the user has finished their turn or it is appropriate for you to take your turn, answer with 'yes'. If you think the user is not done with their turn, answer with 'no'. Answer with only 'yes' or 'no'.<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nSpeech segment: 안녕<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+}

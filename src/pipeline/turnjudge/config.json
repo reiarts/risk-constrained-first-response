@@ -1,0 +1,71 @@
+{
+ "package": "turnjudge",
+ "version": "0.1",
+ "made": "2026-11-04",
+ "source": "연구 1 고정 판단층 — 개발 홀드아웃 주 사양 F6p′ · cont35",
+ "assets": {
+  "t8": {
+   "file": "h2/t8prime_v2.pkl",
+   "sha256": "1706a5d8444faf62a6e7fe2717b969eb401311ed9d68e1ab76f83c16af62774f"
+  },
+  "combiner": {
+   "file": "h2/gen_v2.pkl",
+   "arm": "F6p",
+   "sha256": "d9e4cfdc58e5bd01e3c9fbf2722b980fb853a738e4560ec291341d3953651ef3"
+  },
+  "vap": {
+   "code": "VoiceActivityProjection",
+   "ckpt": "v71/best.pt",
+   "sha256": "자가시험에서 기록"
+  }
+ },
+ "features": {
+  "order": [
+   "logit_s",
+   "logit_t8",
+   "conf",
+   "text_age",
+   "log_words",
+   "proc_age"
+  ],
+  "token_frame_s": 0.08,
+  "context_s": 20.0,
+  "last_words": 8,
+  "meta_round": 6,
+  "no_text_value": 20.0
+ },
+ "vap": {
+  "sr": 16000,
+  "frames_per_s": 50,
+  "window_s": 20.0,
+  "frame_shift": -1,
+  "s_round": 4,
+  "channels": [
+   "말하던 사람(운영: 사용자 마이크)",
+   "상대(운영: AI 재생 PCM)"
+  ]
+ },
+ "combiner": {
+  "p_clip": 1e-06,
+  "p_round": 5
+ },
+ "policy": {
+  "mode": "cont35",
+  "grid_s": 0.1,
+  "theta": {
+   "cont35": 0.34176,
+   "event": 0.30655,
+   "cont10": 0.45132
+  },
+  "theta_source": "cal_theta.json(15a800d3…) · cal31 442조각 · 두 상한 α=127/2448 · β=41/5.365361111111111h 아래 1.5초 안 결정률 최대(전수 열거)",
+  "risk_caps": {
+   "hold_intrusion_max": 0.05187908496732026,
+   "speech_reply_per_h_max": 7.641610536724773
+  }
+ },
+ "fallback": {
+  "asr_stall_s": 2.0,
+  "rule": "VAP 점수 없음 또는 ASR 이 asr_stall_s 넘게 청크를 못 냄 → defer(판단층 판단 안 함 · 서버 기존 규칙으로 후퇴). 글 점수 0 + θ 고정으로 계속하지 않는다(ablation v2 과응답).",
+  "asr_stall_s_note": "2.0 은 초기값 — 자가시험이 holdout2 의 proc_age 분포로 근거를 기록한다"
+ }
+}
